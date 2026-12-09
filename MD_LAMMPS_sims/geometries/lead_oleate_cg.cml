@@ -1,0 +1,27 @@
+<molecule>
+ <atomArray>
+<atom id="a5316" elementType="Pb" x3="94.461273" y3="-32.624152" z3="19.883194" label="xPb"/>
+  <atom id="a5317" elementType="O" x3="92.939772" y3="-32.915493" z3="21.182930" label="OS"/>
+  <atom id="a5318" elementType="C" x3="92.364245" y3="-31.915864" z3="21.886102" label="C"/>
+  <atom id="a5319" elementType="O" x3="92.755932" y3="-30.764396" z3="21.756675" label="OC"/>
+  <atom id="a5320" elementType="C" x3="91.240414" y3="-32.250080" z3="22.823446" label="CH2"/>
+  <atom id="a5321" elementType="C" x3="90.691310" y3="-31.029733" z3="23.545151" label="CH2"/>
+  <atom id="a5322" elementType="C" x3="89.566910" y3="-31.452408" z3="24.466145" label="CH2"/>
+  <atom id="a5323" elementType="C" x3="89.020407" y3="-30.237223" z3="25.184545" label="CH2"/>
+  <atom id="a5324" elementType="C" x3="87.895900" y3="-30.659736" z3="26.105650" label="CH2"/>
+  <atom id="a5325" elementType="C" x3="87.349355" y3="-29.444539" z3="26.824027" label="CH2"/>
+  <atom id="a5326" elementType="C" x3="86.224795" y3="-29.867240" z3="27.744980" label="CH2"/>
+  <atom id="a5327" elementType="C" x3="85.684290" y3="-28.667843" z3="28.454494" label="CH"/>
+  <atom id="a5328" elementType="C" x3="84.680752" y3="-28.738432" z3="29.334129" label="CH"/>
+  <atom id="a5329" elementType="C" x3="84.003911" y3="-30.026011" z3="29.691678" label="CH2"/>
+  <atom id="a5330" elementType="C" x3="82.903113" y3="-29.782448" z3="30.708492" label="CH2"/>
+  <atom id="a5331" elementType="C" x3="81.689477" y3="-29.165600" z3="30.038913" label="CH2"/>
+  <atom id="a5332" elementType="C" x3="80.611066" y3="-28.924432" z3="31.073357" label="CH2"/>
+  <atom id="a5333" elementType="C" x3="79.401366" y3="-28.306493" z3="30.405291" label="CH2"/>
+  <atom id="a5334" elementType="C" x3="78.322845" y3="-28.064593" z3="31.439731" label="CH2"/>
+  <atom id="a5335" elementType="C" x3="77.112965" y3="-27.446427" z3="30.771906" label="CH2"/>
+  <atom id="a5336" elementType="C" x3="76.034421" y3="-27.204490" z3="31.806451" label="CH3"/>
+   </atomArray>
+ <bondArray>
+ </bondArray>
+</molecule>

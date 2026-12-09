@@ -1,0 +1,20 @@
+tolerance 3.0
+filetype xyz
+output n327_dppc.xyz
+
+structure PbS_pair_0.xyz
+number 1
+fixed 0. 0. 0. 0. 0. 0.
+centerofmass
+end structure
+
+structure dppc.xyz
+number 327
+inside box -122. -67. -107. 122. 67. -57.
+atoms 1
+    below plane 0. 0. 1. -91.
+end atoms
+atoms 50
+    over plane 0. 0. 1. -62.
+end atoms
+end structure
